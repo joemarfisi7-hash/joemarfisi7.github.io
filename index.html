@@ -166,6 +166,11 @@
   a.doc .arr{ color:var(--faint); margin-left:0.35rem; }
   a.doc:hover .arr{ color:var(--ink); }
 
+  /* CREDIT INTRO */
+  .sec-intro{ margin:-1.25rem 0 2.75rem; max-width:44rem; }
+  .sec-intro p{ font-size:0.96rem; color:var(--ink-soft); line-height:1.72; margin-bottom:1rem; }
+  .sec-intro p.note{ font-size:0.82rem; color:var(--muted); margin-bottom:0; }
+
   /* EXPERIENCE */
   .xp{ display:flex; flex-direction:column; }
   .xp-row{
@@ -223,6 +228,11 @@
     .xp-row{ grid-template-columns:1fr; gap:0.4rem; }
     .creds{ grid-template-columns:1fr; }
     .nav-links{ gap:1.1rem; }
+    .sec-intro{ margin-top:-1.5rem; }
+  }
+  @media(max-width:460px){
+    .nav-inner{ flex-direction:column; gap:0.5rem; padding-top:0.8rem; padding-bottom:0.8rem; }
+    section{ scroll-margin-top:3.5rem; }
   }
 </style>
 </head>
@@ -233,6 +243,7 @@
     <a href="#" class="nav-name">JOE MARFISI</a>
     <ul class="nav-links">
       <li><a href="#work">Work</a></li>
+      <li><a href="#credit">Credit</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#credentials">Credentials</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -353,10 +364,61 @@
   </div>
 </section>
 
-<section id="experience">
+<section id="credit">
   <div class="wrap">
     <div class="sec-head">
       <span class="sec-num">02</span>
+      <h2 class="sec-title">Credit Analyst</h2>
+    </div>
+
+    <div class="sec-intro">
+      <p>This project started as a credit analysis of RTX as a whole, with me as the lender. I ran into a problem: RTX would never take a loan from a private lender. It is an investment-grade company that can borrow for much less in the public bond market.</p>
+      <p>A professor at the University of Nebraska suggested I look at a carve-out instead, so I made the pivot. I took the aircraft interiors business out of Collins Aerospace, one of RTX's three segments, and called it NewCo. A private equity firm buys it, and I decide whether to lend them the money.</p>
+      <p class="note">The deal is hypothetical. RTX has not announced a sale of its interiors business.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-rail">
+        <span class="tk">MEMO</span>
+        <span class="pill model">Lend</span>
+      </div>
+      <div>
+        <div class="card-co">NewCo Credit Memo</div>
+        <div class="card-line">Dec 2026 <span class="dot">·</span> Unitranche Loan <span class="dot">·</span> Recommendation</div>
+        <p class="body">I recommend lending $2.77 billion to NewCo, but only with four protections in place. The sponsor says adjusted EBITDA is $630 million. I got to $554 million and sized the loan off my number. The stress test also showed that NewCo starts drawing on its revolver after a 21% drop in EBITDA, while the leverage covenant doesn't break until 28%. That gap is why I asked for a minimum liquidity covenant.</p>
+        <div class="val-line"><span class="k">Results</span> &nbsp;5.0x leverage at close <span class="dot">·</span> 9.6% lender IRR <span class="dot">·</span> 69% recovery in default</div>
+        <div class="links">
+          <div class="link-row">
+            <a class="doc" href="NewCo%20Credit%20Memo%20(1)%20(3).pdf" download="NewCo_Credit_Memo.pdf">Credit Memo<span class="arr">↓</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-rail">
+        <span class="tk">LBO</span>
+        <span class="pill model">Model</span>
+      </div>
+      <div>
+        <div class="card-co">Collins Interiors Carve-Out LBO</div>
+        <div class="card-line">FY2025 10-K <span class="dot">·</span> Debt Schedule <span class="dot">·</span> Stress Tests</div>
+        <p class="body">RTX doesn't report interiors on its own, so I estimated NewCo's numbers from Collins's FY2025 results and checked the size against B/E Aerospace and Safran. The model compares the sponsor's EBITDA to mine, then runs a five-year debt schedule with a cash sweep and covenant tests. It also has a downside case, a severe case, and a rate shock, and ends with lender returns and what we would recover in a default.</p>
+        <div class="val-line"><span class="k">Deal</span> &nbsp;Price $6.3B <span class="dot">·</span> Loan $2.77B <span class="dot">·</span> Sponsor equity $3.79B</div>
+        <div class="links">
+          <div class="link-row">
+            <a class="doc" href="Collins_Interiors_LBO_Final%20(1).xlsx" download="Collins_Interiors_LBO.xlsx">LBO Model<span class="arr">↓</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">03</span>
       <h2 class="sec-title">Experience</h2>
     </div>
     <div class="xp">
@@ -391,7 +453,7 @@
 <section id="credentials">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-num">03</span>
+      <span class="sec-num">04</span>
       <h2 class="sec-title">Credentials</h2>
     </div>
     <div class="creds">
